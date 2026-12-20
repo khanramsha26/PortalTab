@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PortalTab — Cross-Window Physics</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">CROSS-WINDOW PHYSICS</p>
+        <h1>Portal<span>Tab</span></h1>
+        <p class="subtitle">One ball. Two windows. One shared space.</p>
+      </div>
+
+      <div class="connection">
+        <span id="connectionDot" class="status-dot"></span>
+        <span id="connectionStatus">Searching for peers...</span>
+      </div>
+    </header>
+
+    <section class="dashboard">
+      <article class="info-card">
+        <span class="card-label">YOUR WINDOW ID</span>
+        <strong id="windowId">Connecting...</strong>
+      </article>
+
+      <article class="info-card">
+        <span class="card-label">CONNECTED PEER</span>
+        <strong id="peerId">None</strong>
+      </article>
+
+      <article class="info-card">
+        <span class="card-label">WINDOW POSITION</span>
+        <strong id="windowPosition">0, 0</strong>
+      </article>
+
+      <article class="info-card">
+        <span class="card-label">BALL STATUS</span>
+        <strong id="ballStatus">No ball</strong>
+      </article>
+    </section>
+
+    <section class="instructions">
+      <div class="instruction-icon">✦</div>
+      <div>
+        <strong>How to play</strong>
+        <p>Drag the ball and release it to launch. Place two browser windows side by side to send the ball through a portal.</p>
+      </div>
+    </section>
+
+    <section class="controls">
+      <button id="spawnBtn" class="primary-btn">＋ Spawn Ball</button>
+      <button id="resetBtn" class="secondary-btn">↻ Reset</button>
+      <span id="controlMessage">Waiting for connection...</span>
+    </section>
+
+    <section class="arena-wrapper">
+      <div class="arena" id="arena">
+        <canvas id="physicsCanvas"></canvas>
+
+        <div id="emptyMessage" class="empty-message">
+          <div class="empty-icon">◉</div>
+          <h2>Ready for launch</h2>
+          <p>Spawn a ball to begin the simulation.</p>
+        </div>
+
+        <div class="portal-label portal-label-left">LEFT PORTAL</div>
+        <div class="portal-label portal-label-right">RIGHT PORTAL</div>
+      </div>
+    </section>
+
+    <footer>
+      <span>PORTALTAB / VANILLA JAVASCRIPT</span>
+      <span>BROADCASTCHANNEL API</span>
+    </footer>
+  </main>
+</body>
+</html>
